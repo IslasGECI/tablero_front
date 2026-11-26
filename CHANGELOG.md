@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ### Added
 
+- Greeting page at `/hola/` that reads `/auth/me` and falls back to a sign-in message when no session or endpoint is available.
 - New checa-datos front-end at `/checa-datos/` to verify trap positions against MapSource records.
 - Favicon and logo from `islas.org.mx` on all pages.
 

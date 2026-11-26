@@ -35,6 +35,20 @@ Checa datos page for verifying trap positions against MapSource records.
 
 ---
 
+## /hola/
+
+Greeting page.
+
+- **Parameters**: None
+- **Returns**: HTML page with `¡Hola <nombre>!` when `/auth/me` returns an
+  email, or `Por favor inicia tu sesión.` otherwise.
+- **Notes**:
+  - Reads `GET /auth/me`; the endpoint is absent until the auth service exists.
+  - Derives the name from the local part of the email, splitting on dots.
+  - Reached directly; the root portal does not link to it.
+
+---
+
 ## /js/json2table.js
 
 JavaScript module that populates the reproducibility table.
